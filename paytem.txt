@@ -1,3 +1,5 @@
 first line
 second line
-added a new line   
+added a new line
+newline 
+newline 2   
